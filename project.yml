@@ -1,0 +1,51 @@
+name: ZenEngine
+options:
+  bundleIdPrefix: com.sanjaymishra
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  ZenEngine:
+    type: application
+    platform: iOS
+    sources:
+      - path: ios/ZenEngine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sanjaymishra.ZenEngine
+        PRODUCT_NAME: ZenEngine
+        SWIFT_VERSION: 5.10
+        INFOPLIST_FILE: ios/ZenEngine/Info.plist
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 0.1.0
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: ios/ZenEngine/Info.plist
+      properties:
+        UILaunchScreen:
+          UIColorName: ""
+        NSCameraUsageDescription: Zen Engine uses the camera to guide yoga form and breathing alignment.
+        NSMicrophoneUsageDescription: Zen Engine uses the microphone for voice check-ins and guided sessions.
+        NSSpeechRecognitionUsageDescription: Zen Engine uses speech recognition to convert spoken check-ins into session recommendations.
+        SUPABASE_URL: "https://YOUR_PROJECT.supabase.co"
+        SUPABASE_ANON_KEY: "YOUR_SUPABASE_ANON_KEY"
+        RECOMMENDATION_ENDPOINT: "https://YOUR_PROJECT.supabase.co/functions/v1/generate-session-plan"
+        UIBackgroundModes:
+          - audio
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    scheme:
+      testTargets:
+        - ZenEngineTests
+  ZenEngineTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ios/ZenEngineTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sanjaymishra.ZenEngineTests
+        SWIFT_VERSION: 5.10
+    dependencies:
+      - target: ZenEngine

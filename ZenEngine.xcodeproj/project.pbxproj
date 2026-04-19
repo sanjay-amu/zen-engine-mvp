@@ -1,0 +1,805 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03E226CE165B53CE0F494038 /* PoseFlowLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8925A859729A769A6AEEDDFB /* PoseFlowLibrary.swift */; };
+		066233A790AE7AB1D1F9CF12 /* SoundscapeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCB794D5F8CD5F41098A497 /* SoundscapeEngine.swift */; };
+		0C96D4B8815A8FDC819A4339 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7FC7F9FAA918E79CEFAAB6 /* UserProfile.swift */; };
+		0D8C764E048A473805C05148 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06594A7F1B86304A41FEFE19 /* RootView.swift */; };
+		10EE4D7C637FBCF03AD0B219 /* PranayamaPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D68CFEDE0992C5CD5B653259 /* PranayamaPlayerView.swift */; };
+		15FFF216C434C7BD01B5CC6F /* FlowTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2A5C7A2DFE199BC0EDF010 /* FlowTimerView.swift */; };
+		181F97DECFC02FB95806F866 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 956F293A56E01F94B8627ADA /* LibraryView.swift */; };
+		1B729EF393CBA30516B8537C /* WellnessIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCF7D4CE6781C78F08824C61 /* WellnessIntent.swift */; };
+		1C17C88B619FDC4BD0B58FA3 /* PoseFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9873AA70B0663CF65531598F /* PoseFlow.swift */; };
+		1DF4645E86EB0DE1596A4139 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90F43572A8CB7DA43FA641F /* CameraPreviewView.swift */; };
+		1F2258776B2E11F1A38C6A6B /* ProgressViewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C24B0ABBADFE322D280FF4 /* ProgressViewScreen.swift */; };
+		2310AD0DA7A2B7889F11D09B /* IntentOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD542611AD689125B3D39CF /* IntentOnboardingView.swift */; };
+		2E1C53DD7581B25551C9F56D /* PoseFlowCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 477636DB206341EC43ADD2E2 /* PoseFlowCarouselView.swift */; };
+		301DD9B13132A9C62E7374EC /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BE31688E99EA511D0FDB44 /* AppServices.swift */; };
+		338D9F66CF9DDB630BD4CB8F /* PranayamaSoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E15096AF74A50EC21278B15B /* PranayamaSoundEngine.swift */; };
+		370038E15D240227C6A2A350 /* RemoteRecommendationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1DDC0E756300BC58E174C73 /* RemoteRecommendationService.swift */; };
+		3BB54E70C0C74FAD5D880450 /* PoseCueAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF4EEC25981B8D96E172F46 /* PoseCueAnimationView.swift */; };
+		3BCB31254DC1286691A55618 /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08B1450C952E2CB8A64D6EC6 /* FlowLayout.swift */; };
+		3E0F7B27FCF687DFA9C5CEB1 /* RecommendationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FB1403A4C56E311789ED935 /* RecommendationService.swift */; };
+		40216513F73AB1BF2375EBE9 /* BreathingTechnique.swift in Sources */ = {isa = PBXBuildFile; fileRef = 970FA90728ECC2B76CEE2519 /* BreathingTechnique.swift */; };
+		45F5435DF7ADF79D43901077 /* AtmosphereMixerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F9CC2BE2E698EC5748E3546 /* AtmosphereMixerEngine.swift */; };
+		5003ACD53798C67E104BAA27 /* AdaptiveBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC30C78C6E5D1D5C54AA64C5 /* AdaptiveBackground.swift */; };
+		5046F461A7497E5939D8B911 /* PersistedCheckIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = B426AF4DAB7A65DFCFA9DFE4 /* PersistedCheckIn.swift */; };
+		5F2BFD9FF54132D4700F4E86 /* LaunchCinematicView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6C8ED5528C0B9CFC1FEA2AB /* LaunchCinematicView.swift */; };
+		6238ED4A00C9EAAFB1491198 /* VoiceCheckInController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E6CA6FBCBD1F6CD8A0BA6AC /* VoiceCheckInController.swift */; };
+		646A9D7AB84D3B7DA1362D7A /* BioPulseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE68384AF3AAD8029A88AC21 /* BioPulseView.swift */; };
+		69BC995362BA64D5E9ACD296 /* SanctuaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E092A88569EF395FA1B9F5E /* SanctuaryView.swift */; };
+		70E242481F19A283955BEBBE /* ContentLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B7D60D7E64424A905C2793C /* ContentLibrary.swift */; };
+		71412883A903D79ECC7CDA3D /* SupabaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BBA44791CF44B626E0CFB2D /* SupabaseConfig.swift */; };
+		769FED69C9E214344C143153 /* BreathingCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A95E2E9D780DB6A8D8CD3C71 /* BreathingCatalog.swift */; };
+		7C57813EB7DC10FC18DFB855 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB5CB7C925DD10CFAEA39D85 /* AppState.swift */; };
+		7E5F4A9F9A4AA025D75763AE /* SessionPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88F90D5827E9D38EC1E6873D /* SessionPlayerView.swift */; };
+		85A86CEB2C646104F1950102 /* SessionLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AE04877715CF8D48B8CAEA4 /* SessionLibrary.swift */; };
+		8658D3AD6E519EC8FCDF3E4B /* AppStorageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96C91C806696480AA22D8A4 /* AppStorageStore.swift */; };
+		8CABDAA97AF5699882B74434 /* ContentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A80047423D3574CE6E3980 /* ContentModels.swift */; };
+		9024D737D9F0BBB89759919E /* PoseFlowDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334078FE00F48C4527FD8AC5 /* PoseFlowDetailView.swift */; };
+		90F441FA880A6DB451AF0993 /* MorningSkyHeroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 123ED2B10791E1B154F91AD0 /* MorningSkyHeroView.swift */; };
+		92CF3D984B9945E939575626 /* FrostedCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D3F98F8BC3FD69C134C749 /* FrostedCard.swift */; };
+		93299648A74C235C77642FA0 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3931BE8465B3BA4E50CA45EA /* ProfileView.swift */; };
+		98BED28DD8E8F4B9DA939A7C /* CompletedSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 326FDAD1B503B4222C3A4AFA /* CompletedSession.swift */; };
+		9BB78EA9D734E3E61F1B2A5E /* ButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5B688DAF1FCA928950552E /* ButtonStyles.swift */; };
+		9BB8DC3F1BDB0CADBF966468 /* PracticeHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681C8AE65CCAE14D480199B2 /* PracticeHubView.swift */; };
+		A089A7D2B75FE791733FEB96 /* OnboardingIntroSoundscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = B29FB72325A7D516FD77F98B /* OnboardingIntroSoundscape.swift */; };
+		A2A4D3B1777143FE756A8BEB /* IntentSuggestionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA7DF19D1E03B6C39916541 /* IntentSuggestionService.swift */; };
+		B520761DE7203D397C628B09 /* VisionSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDCE2B5DB815EB9116009E5 /* VisionSessionViewModel.swift */; };
+		B6BA6EB63BF9DB7CB860B026 /* ZenEngineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C61853C3A40171498848828 /* ZenEngineApp.swift */; };
+		B6F5D4141326C43EB16121E6 /* DailyIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C749EAE44D9E2FB93C87DE /* DailyIntent.swift */; };
+		B95AB6B43EAE438FEFFCA531 /* SessionRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEC0446C17AC8E500567983E /* SessionRecommendation.swift */; };
+		B9E411C3DE63972197D8AE49 /* CheckInComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63219FA6137FD6A699D91435 /* CheckInComposerView.swift */; };
+		CB8211B526FB91E0D62E4F7F /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221436F5F27BBDFA9551A1AD /* NowPlayingView.swift */; };
+		CEF4E2F61EE221954C5AED12 /* FloatingNowPlayingBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB1F2A211A7A4F2037628F0 /* FloatingNowPlayingBar.swift */; };
+		D1164DE54B38CF437D08289B /* CheckInOrbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3690A8E69F8C010A68236092 /* CheckInOrbView.swift */; };
+		D6BBE97AF8D37BBD0002051D /* RecommendationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 539D43D5CF5A37F9252E28E5 /* RecommendationServiceTests.swift */; };
+		DC07BE83EF1E910AB10DC871 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6640FDCCD635EFE129F2E5DC /* TodayView.swift */; };
+		E0ED7758ED286A538471BCFE /* YogaMiniFlowPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90BE3293714B8624889803BE /* YogaMiniFlowPlayerView.swift */; };
+		E49E3DE1A6CF086A1DD17768 /* BreathPacingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD6C0FF05FC4BCFD8963727 /* BreathPacingView.swift */; };
+		E7CF5D639BB2486C0810C6A8 /* CalmModalContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1102B759EDE2B99116583E38 /* CalmModalContainer.swift */; };
+		E8DA062AAD1BBD851DA57944 /* CheckInInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE8EB8FFF1868086729CBA3C /* CheckInInput.swift */; };
+		E90701AA0F4F2CC37BD4016A /* RestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86CA820F00DA4FA20677F5B3 /* RestView.swift */; };
+		EB62E069F866C66D9B88D172 /* BreathingCatalogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1A5ED3E1F9557E8811EC93B /* BreathingCatalogView.swift */; };
+		F43A09B3CB96291A20C919B9 /* ZenTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBE9FE0A63F3590ABF24C468 /* ZenTheme.swift */; };
+		F6F16C3A8CAAC56AFB2A54E4 /* InteractiveAnatomyMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC5884E2E7B1E5FD4C867A9 /* InteractiveAnatomyMapView.swift */; };
+		F80BD42D1EAD8581E43C07EA /* VisionSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FFA9AABDEFCF7D9ACF9221 /* VisionSetupView.swift */; };
+		F815D68C19B243C45DE06D1B /* AudioPlaybackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC161417B7EC8E62E89585E1 /* AudioPlaybackController.swift */; };
+		FB9E77CC2BC945389678016F /* AtmosphereMixerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AF80FB4B77C8C9F0D243606 /* AtmosphereMixerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E2B4A0FE367C758CA2969079 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2CF0073F33BB9E1802B4B7A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4322237632C6CAD0E660944;
+			remoteInfo = ZenEngine;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06594A7F1B86304A41FEFE19 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		08B1450C952E2CB8A64D6EC6 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		0B7D60D7E64424A905C2793C /* ContentLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentLibrary.swift; sourceTree = "<group>"; };
+		0E092A88569EF395FA1B9F5E /* SanctuaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SanctuaryView.swift; sourceTree = "<group>"; };
+		0F9CC2BE2E698EC5748E3546 /* AtmosphereMixerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtmosphereMixerEngine.swift; sourceTree = "<group>"; };
+		1102B759EDE2B99116583E38 /* CalmModalContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalmModalContainer.swift; sourceTree = "<group>"; };
+		123ED2B10791E1B154F91AD0 /* MorningSkyHeroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorningSkyHeroView.swift; sourceTree = "<group>"; };
+		1C61853C3A40171498848828 /* ZenEngineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZenEngineApp.swift; sourceTree = "<group>"; };
+		1DDCFEDFE88407C8FB6C4518 /* ZenEngine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZenEngine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E6CA6FBCBD1F6CD8A0BA6AC /* VoiceCheckInController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCheckInController.swift; sourceTree = "<group>"; };
+		221436F5F27BBDFA9551A1AD /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		326FDAD1B503B4222C3A4AFA /* CompletedSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompletedSession.swift; sourceTree = "<group>"; };
+		334078FE00F48C4527FD8AC5 /* PoseFlowDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseFlowDetailView.swift; sourceTree = "<group>"; };
+		3690A8E69F8C010A68236092 /* CheckInOrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInOrbView.swift; sourceTree = "<group>"; };
+		37A80047423D3574CE6E3980 /* ContentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentModels.swift; sourceTree = "<group>"; };
+		38FFA9AABDEFCF7D9ACF9221 /* VisionSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionSetupView.swift; sourceTree = "<group>"; };
+		3931BE8465B3BA4E50CA45EA /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		3FB1403A4C56E311789ED935 /* RecommendationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationService.swift; sourceTree = "<group>"; };
+		477636DB206341EC43ADD2E2 /* PoseFlowCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseFlowCarouselView.swift; sourceTree = "<group>"; };
+		4AF80FB4B77C8C9F0D243606 /* AtmosphereMixerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtmosphereMixerView.swift; sourceTree = "<group>"; };
+		4DF4EEC25981B8D96E172F46 /* PoseCueAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseCueAnimationView.swift; sourceTree = "<group>"; };
+		4FA7DF19D1E03B6C39916541 /* IntentSuggestionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentSuggestionService.swift; sourceTree = "<group>"; };
+		4FB1F2A211A7A4F2037628F0 /* FloatingNowPlayingBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingNowPlayingBar.swift; sourceTree = "<group>"; };
+		539D43D5CF5A37F9252E28E5 /* RecommendationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationServiceTests.swift; sourceTree = "<group>"; };
+		63219FA6137FD6A699D91435 /* CheckInComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInComposerView.swift; sourceTree = "<group>"; };
+		63C749EAE44D9E2FB93C87DE /* DailyIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyIntent.swift; sourceTree = "<group>"; };
+		6640FDCCD635EFE129F2E5DC /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		681C8AE65CCAE14D480199B2 /* PracticeHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeHubView.swift; sourceTree = "<group>"; };
+		6A7FC7F9FAA918E79CEFAAB6 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		6D5B688DAF1FCA928950552E /* ButtonStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonStyles.swift; sourceTree = "<group>"; };
+		77EF0134D2FB6A744DB1820E /* ZenEngineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZenEngineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		79C24B0ABBADFE322D280FF4 /* ProgressViewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressViewScreen.swift; sourceTree = "<group>"; };
+		7AC5884E2E7B1E5FD4C867A9 /* InteractiveAnatomyMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveAnatomyMapView.swift; sourceTree = "<group>"; };
+		86CA820F00DA4FA20677F5B3 /* RestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestView.swift; sourceTree = "<group>"; };
+		88F90D5827E9D38EC1E6873D /* SessionPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPlayerView.swift; sourceTree = "<group>"; };
+		8925A859729A769A6AEEDDFB /* PoseFlowLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseFlowLibrary.swift; sourceTree = "<group>"; };
+		8AE04877715CF8D48B8CAEA4 /* SessionLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLibrary.swift; sourceTree = "<group>"; };
+		8BBA44791CF44B626E0CFB2D /* SupabaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseConfig.swift; sourceTree = "<group>"; };
+		90BE3293714B8624889803BE /* YogaMiniFlowPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YogaMiniFlowPlayerView.swift; sourceTree = "<group>"; };
+		91D3F98F8BC3FD69C134C749 /* FrostedCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostedCard.swift; sourceTree = "<group>"; };
+		956F293A56E01F94B8627ADA /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		970FA90728ECC2B76CEE2519 /* BreathingTechnique.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingTechnique.swift; sourceTree = "<group>"; };
+		9873AA70B0663CF65531598F /* PoseFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseFlow.swift; sourceTree = "<group>"; };
+		A95E2E9D780DB6A8D8CD3C71 /* BreathingCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingCatalog.swift; sourceTree = "<group>"; };
+		ABCB794D5F8CD5F41098A497 /* SoundscapeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundscapeEngine.swift; sourceTree = "<group>"; };
+		AC161417B7EC8E62E89585E1 /* AudioPlaybackController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlaybackController.swift; sourceTree = "<group>"; };
+		ACDCE2B5DB815EB9116009E5 /* VisionSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionSessionViewModel.swift; sourceTree = "<group>"; };
+		B29FB72325A7D516FD77F98B /* OnboardingIntroSoundscape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingIntroSoundscape.swift; sourceTree = "<group>"; };
+		B426AF4DAB7A65DFCFA9DFE4 /* PersistedCheckIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistedCheckIn.swift; sourceTree = "<group>"; };
+		B96C91C806696480AA22D8A4 /* AppStorageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorageStore.swift; sourceTree = "<group>"; };
+		BD2A5C7A2DFE199BC0EDF010 /* FlowTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowTimerView.swift; sourceTree = "<group>"; };
+		BE8EB8FFF1868086729CBA3C /* CheckInInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInInput.swift; sourceTree = "<group>"; };
+		BEAD590DD0BACCD7EBAB4E1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C90F43572A8CB7DA43FA641F /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		CCF7D4CE6781C78F08824C61 /* WellnessIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellnessIntent.swift; sourceTree = "<group>"; };
+		CE68384AF3AAD8029A88AC21 /* BioPulseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BioPulseView.swift; sourceTree = "<group>"; };
+		D1A5ED3E1F9557E8811EC93B /* BreathingCatalogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingCatalogView.swift; sourceTree = "<group>"; };
+		D1DDC0E756300BC58E174C73 /* RemoteRecommendationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteRecommendationService.swift; sourceTree = "<group>"; };
+		D68CFEDE0992C5CD5B653259 /* PranayamaPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PranayamaPlayerView.swift; sourceTree = "<group>"; };
+		DB5CB7C925DD10CFAEA39D85 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		DBE9FE0A63F3590ABF24C468 /* ZenTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZenTheme.swift; sourceTree = "<group>"; };
+		DCD542611AD689125B3D39CF /* IntentOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentOnboardingView.swift; sourceTree = "<group>"; };
+		DCD6C0FF05FC4BCFD8963727 /* BreathPacingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathPacingView.swift; sourceTree = "<group>"; };
+		E15096AF74A50EC21278B15B /* PranayamaSoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PranayamaSoundEngine.swift; sourceTree = "<group>"; };
+		E5BE31688E99EA511D0FDB44 /* AppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppServices.swift; sourceTree = "<group>"; };
+		EEC0446C17AC8E500567983E /* SessionRecommendation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRecommendation.swift; sourceTree = "<group>"; };
+		F6C8ED5528C0B9CFC1FEA2AB /* LaunchCinematicView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchCinematicView.swift; sourceTree = "<group>"; };
+		FC30C78C6E5D1D5C54AA64C5 /* AdaptiveBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveBackground.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0453B30A23E6C8BEA40E562C /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				3931BE8465B3BA4E50CA45EA /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		07A54B07D108013A79785572 /* Atmosphere */ = {
+			isa = PBXGroup;
+			children = (
+				4AF80FB4B77C8C9F0D243606 /* AtmosphereMixerView.swift */,
+			);
+			path = Atmosphere;
+			sourceTree = "<group>";
+		};
+		0EFA554073C8DD6C5C46EDD4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1DDCFEDFE88407C8FB6C4518 /* ZenEngine.app */,
+				77EF0134D2FB6A744DB1820E /* ZenEngineTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		206B43C42C17D5AF16B10803 /* Rest */ = {
+			isa = PBXGroup;
+			children = (
+				86CA820F00DA4FA20677F5B3 /* RestView.swift */,
+			);
+			path = Rest;
+			sourceTree = "<group>";
+		};
+		28BE9BD793A563BCA1F960C3 /* Practice */ = {
+			isa = PBXGroup;
+			children = (
+				681C8AE65CCAE14D480199B2 /* PracticeHubView.swift */,
+			);
+			path = Practice;
+			sourceTree = "<group>";
+		};
+		2A607A44C7952DE692232F46 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				63219FA6137FD6A699D91435 /* CheckInComposerView.swift */,
+				3690A8E69F8C010A68236092 /* CheckInOrbView.swift */,
+				7AC5884E2E7B1E5FD4C867A9 /* InteractiveAnatomyMapView.swift */,
+				4DF4EEC25981B8D96E172F46 /* PoseCueAnimationView.swift */,
+				477636DB206341EC43ADD2E2 /* PoseFlowCarouselView.swift */,
+				334078FE00F48C4527FD8AC5 /* PoseFlowDetailView.swift */,
+				6640FDCCD635EFE129F2E5DC /* TodayView.swift */,
+				1E6CA6FBCBD1F6CD8A0BA6AC /* VoiceCheckInController.swift */,
+				90BE3293714B8624889803BE /* YogaMiniFlowPlayerView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		370FBECF55BF0C4136B959BF = {
+			isa = PBXGroup;
+			children = (
+				ED8B07F8F257912330E0FE33 /* ZenEngine */,
+				78605F0CFF19689ADE124DCA /* ZenEngineTests */,
+				0EFA554073C8DD6C5C46EDD4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		38899BE2BF3915296F82A280 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				DCD542611AD689125B3D39CF /* IntentOnboardingView.swift */,
+				F6C8ED5528C0B9CFC1FEA2AB /* LaunchCinematicView.swift */,
+				123ED2B10791E1B154F91AD0 /* MorningSkyHeroView.swift */,
+				B29FB72325A7D516FD77F98B /* OnboardingIntroSoundscape.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		5805754CB0E74787AAE2B77B /* Flow */ = {
+			isa = PBXGroup;
+			children = (
+				BD2A5C7A2DFE199BC0EDF010 /* FlowTimerView.swift */,
+			);
+			path = Flow;
+			sourceTree = "<group>";
+		};
+		5EC2C3D38B00D20A5B0231C0 /* Vision */ = {
+			isa = PBXGroup;
+			children = (
+				C90F43572A8CB7DA43FA641F /* CameraPreviewView.swift */,
+				ACDCE2B5DB815EB9116009E5 /* VisionSessionViewModel.swift */,
+				38FFA9AABDEFCF7D9ACF9221 /* VisionSetupView.swift */,
+			);
+			path = Vision;
+			sourceTree = "<group>";
+		};
+		62C7425EE477AFC000780224 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				07A54B07D108013A79785572 /* Atmosphere */,
+				AE1E24472644F223C1DF7BAE /* Biofeedback */,
+				D85C1826476EABE420295214 /* Breathing */,
+				696B3AAACA9FB434971DE4C8 /* Content */,
+				5805754CB0E74787AAE2B77B /* Flow */,
+				38899BE2BF3915296F82A280 /* Onboarding */,
+				28BE9BD793A563BCA1F960C3 /* Practice */,
+				0453B30A23E6C8BEA40E562C /* Profile */,
+				DC748418248C5A0C1A4767FB /* Progress */,
+				206B43C42C17D5AF16B10803 /* Rest */,
+				BB6ACEC074781888FEB7E227 /* Session */,
+				2A607A44C7952DE692232F46 /* Today */,
+				5EC2C3D38B00D20A5B0231C0 /* Vision */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		696B3AAACA9FB434971DE4C8 /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				956F293A56E01F94B8627ADA /* LibraryView.swift */,
+				221436F5F27BBDFA9551A1AD /* NowPlayingView.swift */,
+				0E092A88569EF395FA1B9F5E /* SanctuaryView.swift */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		6D06CAC9E69F56AB3DE1D2D2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DB5CB7C925DD10CFAEA39D85 /* AppState.swift */,
+				06594A7F1B86304A41FEFE19 /* RootView.swift */,
+				1C61853C3A40171498848828 /* ZenEngineApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		78605F0CFF19689ADE124DCA /* ZenEngineTests */ = {
+			isa = PBXGroup;
+			children = (
+				539D43D5CF5A37F9252E28E5 /* RecommendationServiceTests.swift */,
+			);
+			name = ZenEngineTests;
+			path = ios/ZenEngineTests;
+			sourceTree = "<group>";
+		};
+		868C609CB235D3B10047FA30 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FC30C78C6E5D1D5C54AA64C5 /* AdaptiveBackground.swift */,
+				6D5B688DAF1FCA928950552E /* ButtonStyles.swift */,
+				1102B759EDE2B99116583E38 /* CalmModalContainer.swift */,
+				4FB1F2A211A7A4F2037628F0 /* FloatingNowPlayingBar.swift */,
+				08B1450C952E2CB8A64D6EC6 /* FlowLayout.swift */,
+				91D3F98F8BC3FD69C134C749 /* FrostedCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		86EA93C19C9997260A8E7638 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				970FA90728ECC2B76CEE2519 /* BreathingTechnique.swift */,
+				BE8EB8FFF1868086729CBA3C /* CheckInInput.swift */,
+				326FDAD1B503B4222C3A4AFA /* CompletedSession.swift */,
+				37A80047423D3574CE6E3980 /* ContentModels.swift */,
+				63C749EAE44D9E2FB93C87DE /* DailyIntent.swift */,
+				B426AF4DAB7A65DFCFA9DFE4 /* PersistedCheckIn.swift */,
+				9873AA70B0663CF65531598F /* PoseFlow.swift */,
+				EEC0446C17AC8E500567983E /* SessionRecommendation.swift */,
+				6A7FC7F9FAA918E79CEFAAB6 /* UserProfile.swift */,
+				CCF7D4CE6781C78F08824C61 /* WellnessIntent.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9E53C50C808538996452D40A /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				DBE9FE0A63F3590ABF24C468 /* ZenTheme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		AE1E24472644F223C1DF7BAE /* Biofeedback */ = {
+			isa = PBXGroup;
+			children = (
+				CE68384AF3AAD8029A88AC21 /* BioPulseView.swift */,
+			);
+			path = Biofeedback;
+			sourceTree = "<group>";
+		};
+		BB6ACEC074781888FEB7E227 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				DCD6C0FF05FC4BCFD8963727 /* BreathPacingView.swift */,
+				88F90D5827E9D38EC1E6873D /* SessionPlayerView.swift */,
+				ABCB794D5F8CD5F41098A497 /* SoundscapeEngine.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		BF9DE11158D062EF588D49AF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E5BE31688E99EA511D0FDB44 /* AppServices.swift */,
+				B96C91C806696480AA22D8A4 /* AppStorageStore.swift */,
+				0F9CC2BE2E698EC5748E3546 /* AtmosphereMixerEngine.swift */,
+				AC161417B7EC8E62E89585E1 /* AudioPlaybackController.swift */,
+				A95E2E9D780DB6A8D8CD3C71 /* BreathingCatalog.swift */,
+				0B7D60D7E64424A905C2793C /* ContentLibrary.swift */,
+				4FA7DF19D1E03B6C39916541 /* IntentSuggestionService.swift */,
+				8925A859729A769A6AEEDDFB /* PoseFlowLibrary.swift */,
+				3FB1403A4C56E311789ED935 /* RecommendationService.swift */,
+				D1DDC0E756300BC58E174C73 /* RemoteRecommendationService.swift */,
+				8AE04877715CF8D48B8CAEA4 /* SessionLibrary.swift */,
+				8BBA44791CF44B626E0CFB2D /* SupabaseConfig.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D85C1826476EABE420295214 /* Breathing */ = {
+			isa = PBXGroup;
+			children = (
+				D1A5ED3E1F9557E8811EC93B /* BreathingCatalogView.swift */,
+				D68CFEDE0992C5CD5B653259 /* PranayamaPlayerView.swift */,
+				E15096AF74A50EC21278B15B /* PranayamaSoundEngine.swift */,
+			);
+			path = Breathing;
+			sourceTree = "<group>";
+		};
+		DC748418248C5A0C1A4767FB /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				79C24B0ABBADFE322D280FF4 /* ProgressViewScreen.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		ED8B07F8F257912330E0FE33 /* ZenEngine */ = {
+			isa = PBXGroup;
+			children = (
+				BEAD590DD0BACCD7EBAB4E1C /* Info.plist */,
+				6D06CAC9E69F56AB3DE1D2D2 /* App */,
+				868C609CB235D3B10047FA30 /* Components */,
+				9E53C50C808538996452D40A /* DesignSystem */,
+				62C7425EE477AFC000780224 /* Features */,
+				86EA93C19C9997260A8E7638 /* Models */,
+				BF9DE11158D062EF588D49AF /* Services */,
+			);
+			name = ZenEngine;
+			path = ios/ZenEngine;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		143CF5233FFA67A0823CA1B5 /* ZenEngineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9113775A4206CB536133BF0 /* Build configuration list for PBXNativeTarget "ZenEngineTests" */;
+			buildPhases = (
+				53BF1BCC4ADEE7663E98259F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3616D5E8007A94CE3C2FBE96 /* PBXTargetDependency */,
+			);
+			name = ZenEngineTests;
+			packageProductDependencies = (
+			);
+			productName = ZenEngineTests;
+			productReference = 77EF0134D2FB6A744DB1820E /* ZenEngineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D4322237632C6CAD0E660944 /* ZenEngine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A68EFFC49C07F39A9A4B6B7 /* Build configuration list for PBXNativeTarget "ZenEngine" */;
+			buildPhases = (
+				1CDD45FC80CE6C6FB6F31325 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZenEngine;
+			packageProductDependencies = (
+			);
+			productName = ZenEngine;
+			productReference = 1DDCFEDFE88407C8FB6C4518 /* ZenEngine.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2CF0073F33BB9E1802B4B7A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D4322237632C6CAD0E660944 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9DBCDC15971120C774EC66B6 /* Build configuration list for PBXProject "ZenEngine" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 370FBECF55BF0C4136B959BF;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D4322237632C6CAD0E660944 /* ZenEngine */,
+				143CF5233FFA67A0823CA1B5 /* ZenEngineTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CDD45FC80CE6C6FB6F31325 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5003ACD53798C67E104BAA27 /* AdaptiveBackground.swift in Sources */,
+				301DD9B13132A9C62E7374EC /* AppServices.swift in Sources */,
+				7C57813EB7DC10FC18DFB855 /* AppState.swift in Sources */,
+				8658D3AD6E519EC8FCDF3E4B /* AppStorageStore.swift in Sources */,
+				45F5435DF7ADF79D43901077 /* AtmosphereMixerEngine.swift in Sources */,
+				FB9E77CC2BC945389678016F /* AtmosphereMixerView.swift in Sources */,
+				F815D68C19B243C45DE06D1B /* AudioPlaybackController.swift in Sources */,
+				646A9D7AB84D3B7DA1362D7A /* BioPulseView.swift in Sources */,
+				E49E3DE1A6CF086A1DD17768 /* BreathPacingView.swift in Sources */,
+				769FED69C9E214344C143153 /* BreathingCatalog.swift in Sources */,
+				EB62E069F866C66D9B88D172 /* BreathingCatalogView.swift in Sources */,
+				40216513F73AB1BF2375EBE9 /* BreathingTechnique.swift in Sources */,
+				9BB78EA9D734E3E61F1B2A5E /* ButtonStyles.swift in Sources */,
+				E7CF5D639BB2486C0810C6A8 /* CalmModalContainer.swift in Sources */,
+				1DF4645E86EB0DE1596A4139 /* CameraPreviewView.swift in Sources */,
+				B9E411C3DE63972197D8AE49 /* CheckInComposerView.swift in Sources */,
+				E8DA062AAD1BBD851DA57944 /* CheckInInput.swift in Sources */,
+				D1164DE54B38CF437D08289B /* CheckInOrbView.swift in Sources */,
+				98BED28DD8E8F4B9DA939A7C /* CompletedSession.swift in Sources */,
+				70E242481F19A283955BEBBE /* ContentLibrary.swift in Sources */,
+				8CABDAA97AF5699882B74434 /* ContentModels.swift in Sources */,
+				B6F5D4141326C43EB16121E6 /* DailyIntent.swift in Sources */,
+				CEF4E2F61EE221954C5AED12 /* FloatingNowPlayingBar.swift in Sources */,
+				3BCB31254DC1286691A55618 /* FlowLayout.swift in Sources */,
+				15FFF216C434C7BD01B5CC6F /* FlowTimerView.swift in Sources */,
+				92CF3D984B9945E939575626 /* FrostedCard.swift in Sources */,
+				2310AD0DA7A2B7889F11D09B /* IntentOnboardingView.swift in Sources */,
+				A2A4D3B1777143FE756A8BEB /* IntentSuggestionService.swift in Sources */,
+				F6F16C3A8CAAC56AFB2A54E4 /* InteractiveAnatomyMapView.swift in Sources */,
+				5F2BFD9FF54132D4700F4E86 /* LaunchCinematicView.swift in Sources */,
+				181F97DECFC02FB95806F866 /* LibraryView.swift in Sources */,
+				90F441FA880A6DB451AF0993 /* MorningSkyHeroView.swift in Sources */,
+				CB8211B526FB91E0D62E4F7F /* NowPlayingView.swift in Sources */,
+				A089A7D2B75FE791733FEB96 /* OnboardingIntroSoundscape.swift in Sources */,
+				5046F461A7497E5939D8B911 /* PersistedCheckIn.swift in Sources */,
+				3BB54E70C0C74FAD5D880450 /* PoseCueAnimationView.swift in Sources */,
+				1C17C88B619FDC4BD0B58FA3 /* PoseFlow.swift in Sources */,
+				2E1C53DD7581B25551C9F56D /* PoseFlowCarouselView.swift in Sources */,
+				9024D737D9F0BBB89759919E /* PoseFlowDetailView.swift in Sources */,
+				03E226CE165B53CE0F494038 /* PoseFlowLibrary.swift in Sources */,
+				9BB8DC3F1BDB0CADBF966468 /* PracticeHubView.swift in Sources */,
+				10EE4D7C637FBCF03AD0B219 /* PranayamaPlayerView.swift in Sources */,
+				338D9F66CF9DDB630BD4CB8F /* PranayamaSoundEngine.swift in Sources */,
+				93299648A74C235C77642FA0 /* ProfileView.swift in Sources */,
+				1F2258776B2E11F1A38C6A6B /* ProgressViewScreen.swift in Sources */,
+				3E0F7B27FCF687DFA9C5CEB1 /* RecommendationService.swift in Sources */,
+				370038E15D240227C6A2A350 /* RemoteRecommendationService.swift in Sources */,
+				E90701AA0F4F2CC37BD4016A /* RestView.swift in Sources */,
+				0D8C764E048A473805C05148 /* RootView.swift in Sources */,
+				69BC995362BA64D5E9ACD296 /* SanctuaryView.swift in Sources */,
+				85A86CEB2C646104F1950102 /* SessionLibrary.swift in Sources */,
+				7E5F4A9F9A4AA025D75763AE /* SessionPlayerView.swift in Sources */,
+				B95AB6B43EAE438FEFFCA531 /* SessionRecommendation.swift in Sources */,
+				066233A790AE7AB1D1F9CF12 /* SoundscapeEngine.swift in Sources */,
+				71412883A903D79ECC7CDA3D /* SupabaseConfig.swift in Sources */,
+				DC07BE83EF1E910AB10DC871 /* TodayView.swift in Sources */,
+				0C96D4B8815A8FDC819A4339 /* UserProfile.swift in Sources */,
+				B520761DE7203D397C628B09 /* VisionSessionViewModel.swift in Sources */,
+				F80BD42D1EAD8581E43C07EA /* VisionSetupView.swift in Sources */,
+				6238ED4A00C9EAAFB1491198 /* VoiceCheckInController.swift in Sources */,
+				1B729EF393CBA30516B8537C /* WellnessIntent.swift in Sources */,
+				E0ED7758ED286A538471BCFE /* YogaMiniFlowPlayerView.swift in Sources */,
+				B6BA6EB63BF9DB7CB860B026 /* ZenEngineApp.swift in Sources */,
+				F43A09B3CB96291A20C919B9 /* ZenTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		53BF1BCC4ADEE7663E98259F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6BBE97AF8D37BBD0002051D /* RecommendationServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3616D5E8007A94CE3C2FBE96 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4322237632C6CAD0E660944 /* ZenEngine */;
+			targetProxy = E2B4A0FE367C758CA2969079 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B52AFB053A581BFA7119E6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D93W3Q85B5;
+				INFOPLIST_FILE = ios/ZenEngine/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanjaymishra.ZenEngine;
+				PRODUCT_NAME = ZenEngine;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1A6C6D5CD41C1A1F6757767D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = D93W3Q85B5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanjaymishra.ZenEngineTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZenEngine.app/ZenEngine";
+			};
+			name = Debug;
+		};
+		306789138085D108061AA95B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D93W3Q85B5;
+				INFOPLIST_FILE = ios/ZenEngine/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanjaymishra.ZenEngine;
+				PRODUCT_NAME = ZenEngine;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5B2978A55C8E8CDB4750C1A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF2333153BD730A9E99C8A62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = D93W3Q85B5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sanjaymishra.ZenEngineTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZenEngine.app/ZenEngine";
+			};
+			name = Release;
+		};
+		D922444A469D4E38341DFA9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A68EFFC49C07F39A9A4B6B7 /* Build configuration list for PBXNativeTarget "ZenEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B52AFB053A581BFA7119E6F /* Debug */,
+				306789138085D108061AA95B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9DBCDC15971120C774EC66B6 /* Build configuration list for PBXProject "ZenEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B2978A55C8E8CDB4750C1A6 /* Debug */,
+				D922444A469D4E38341DFA9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9113775A4206CB536133BF0 /* Build configuration list for PBXNativeTarget "ZenEngineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A6C6D5CD41C1A1F6757767D /* Debug */,
+				AF2333153BD730A9E99C8A62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D2CF0073F33BB9E1802B4B7A /* Project object */;
+}

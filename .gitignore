@@ -1,0 +1,19 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv311/
+
+# Generated audio and local runtime artifacts
+services/meditation_tts_service/generated/
+
+# macOS / editor
+.idea/
+.vscode/
+
+# Xcode user-specific data
+*.xcuserstate
+xcuserdata/
+

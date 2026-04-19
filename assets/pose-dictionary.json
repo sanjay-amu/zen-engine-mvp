@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "poses": [
+    {
+      "id": "mountain",
+      "displayName": "Mountain",
+      "holdSeconds": 20,
+      "rules": [
+        {
+          "id": "leftHipStack",
+          "points": ["left_shoulder", "left_hip", "left_ankle"],
+          "minAngle": 168,
+          "maxAngle": 180,
+          "cue": "Lengthen through the left side and stack your posture."
+        },
+        {
+          "id": "rightHipStack",
+          "points": ["right_shoulder", "right_hip", "right_ankle"],
+          "minAngle": 168,
+          "maxAngle": 180,
+          "cue": "Lift tall through the right side of your body."
+        }
+      ]
+    },
+    {
+      "id": "down_dog",
+      "displayName": "Down Dog",
+      "holdSeconds": 30,
+      "rules": [
+        {
+          "id": "leftShoulderHipWrist",
+          "points": ["left_wrist", "left_shoulder", "left_hip"],
+          "minAngle": 150,
+          "maxAngle": 178,
+          "cue": "Press the floor away and open through your left shoulder."
+        },
+        {
+          "id": "rightShoulderHipWrist",
+          "points": ["right_wrist", "right_shoulder", "right_hip"],
+          "minAngle": 150,
+          "maxAngle": 178,
+          "cue": "Press the floor away and open through your right shoulder."
+        },
+        {
+          "id": "leftHipKneeAnkle",
+          "points": ["left_hip", "left_knee", "left_ankle"],
+          "minAngle": 160,
+          "maxAngle": 180,
+          "cue": "Send a little more length through the back of your left leg."
+        },
+        {
+          "id": "rightHipKneeAnkle",
+          "points": ["right_hip", "right_knee", "right_ankle"],
+          "minAngle": 160,
+          "maxAngle": 180,
+          "cue": "Send a little more length through the back of your right leg."
+        }
+      ]
+    },
+    {
+      "id": "plank",
+      "displayName": "Plank",
+      "holdSeconds": 20,
+      "rules": [
+        {
+          "id": "leftBodyLine",
+          "points": ["left_shoulder", "left_hip", "left_ankle"],
+          "minAngle": 165,
+          "maxAngle": 180,
+          "cue": "Draw your core in and keep a long line through the left side."
+        },
+        {
+          "id": "rightBodyLine",
+          "points": ["right_shoulder", "right_hip", "right_ankle"],
+          "minAngle": 165,
+          "maxAngle": 180,
+          "cue": "Draw your core in and keep a long line through the right side."
+        }
+      ]
+    },
+    {
+      "id": "warrior_i",
+      "displayName": "Warrior I",
+      "holdSeconds": 25,
+      "rules": [
+        {
+          "id": "frontKneeDepth",
+          "points": ["left_hip", "left_knee", "left_ankle"],
+          "minAngle": 80,
+          "maxAngle": 110,
+          "cue": "Sink a little deeper into the front leg if it feels stable."
+        },
+        {
+          "id": "backLegLength",
+          "points": ["right_hip", "right_knee", "right_ankle"],
+          "minAngle": 165,
+          "maxAngle": 180,
+          "cue": "Press into the back leg and lengthen through the heel."
+        },
+        {
+          "id": "torsoLift",
+          "points": ["left_shoulder", "left_hip", "left_ankle"],
+          "minAngle": 150,
+          "maxAngle": 180,
+          "cue": "Lift your chest slightly and keep the torso tall."
+        }
+      ]
+    },
+    {
+      "id": "cobra",
+      "displayName": "Cobra",
+      "holdSeconds": 20,
+      "rules": [
+        {
+          "id": "leftElbowSoft",
+          "points": ["left_shoulder", "left_elbow", "left_wrist"],
+          "minAngle": 145,
+          "maxAngle": 175,
+          "cue": "Keep a soft bend in the left elbow and broaden the chest."
+        },
+        {
+          "id": "rightElbowSoft",
+          "points": ["right_shoulder", "right_elbow", "right_wrist"],
+          "minAngle": 145,
+          "maxAngle": 175,
+          "cue": "Keep a soft bend in the right elbow and broaden the chest."
+        }
+      ]
+    }
+  ]
+}

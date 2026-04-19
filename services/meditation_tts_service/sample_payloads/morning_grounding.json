@@ -1,0 +1,24 @@
+{
+  "title": "Morning Grounding",
+  "voice_profile": "body_scan_calm",
+  "language": "en",
+  "segments": [
+    {
+      "text": "Find a comfortable seat. Let your shoulders soften and allow your breath to arrive naturally.",
+      "pause_after_ms": 2500
+    },
+    {
+      "text": "Gently notice the inhale. Gently notice the exhale. There is nothing to force.",
+      "pause_after_ms": 3000
+    },
+    {
+      "text": "If the mind wanders, return to the feeling of breathing with patience and warmth.",
+      "pause_after_ms": 4000
+    },
+    {
+      "text": "Take one fuller breath in, and one slower breath out. When you are ready, open your eyes.",
+      "pause_after_ms": 2000
+    }
+  ],
+  "normalize_audio": true
+}
